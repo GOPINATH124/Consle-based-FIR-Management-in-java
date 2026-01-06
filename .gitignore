@@ -1,0 +1,21 @@
+# Add compiled classes to gitignore
+bin/
+*.class
+
+# Add IDE specific files
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# Add OS specific files
+.DS_Store
+Thumbs.db
+
+# Add log files
+*.log
+
+# Keep the bin directory structure but ignore contents
+!bin/.gitkeep
